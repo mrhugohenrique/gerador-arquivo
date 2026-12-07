@@ -42,10 +42,10 @@ Para executar localmente este projeto, siga os passos abaixo:
 
 ```bash
 # Clone este repositório
-$ git clone https://github.com/seuusuario/gerador-de-arquivos.git
+$ git clone https://github.com/mrhugohenrique/gerador-arquivo.git
 
 # Acesse a pasta do projeto
-$ cd gerador-de-arquivos
+$ cd gerador-arquivo
 
 # Abra o arquivo index.html no seu navegador
 ```
